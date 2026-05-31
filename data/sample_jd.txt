@@ -1,0 +1,20 @@
+Software Engineering Intern — Platform Infrastructure
+
+We are looking for a software engineering intern to join our Platform Infrastructure team.
+You will work on distributed systems, internal developer tooling, and cloud infrastructure.
+
+Requirements:
+- Proficiency in Python or Go
+- Understanding of REST APIs and microservices
+- Familiarity with Docker, Kubernetes, or cloud platforms (AWS, GCP, Azure)
+- Experience with databases (SQL or NoSQL)
+- Strong problem-solving skills and ability to work in a fast-paced environment
+
+Nice to have:
+- Contributions to open-source projects
+- Experience with CI/CD pipelines (GitHub Actions, Jenkins)
+- Knowledge of observability tools (Prometheus, Grafana, Datadog)
+- Familiarity with gRPC or message queues (Kafka, Pub/Sub)
+
+You will be expected to ship real features, participate in code reviews,
+and collaborate closely with senior engineers.

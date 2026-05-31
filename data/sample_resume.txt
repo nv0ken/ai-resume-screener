@@ -1,0 +1,38 @@
+Alex Chen
+alex.chen@email.com | github.com/alexchen | linkedin.com/in/alexchen
+
+EDUCATION
+B.S. Computer Science, UC Berkeley — Expected May 2026
+GPA: 3.8/4.0
+
+SKILLS
+Languages: Python, Go, JavaScript, SQL
+Frameworks: FastAPI, Flask, React
+Tools: Docker, Kubernetes, GitHub Actions, Terraform
+Databases: PostgreSQL, Redis, MongoDB
+Cloud: AWS (EC2, S3, Lambda, RDS)
+
+EXPERIENCE
+Software Engineering Intern — Stripe (Summer 2024)
+- Built internal tooling to automate infrastructure provisioning using Terraform and Python
+- Reduced deployment time by 40% by improving CI/CD pipeline with GitHub Actions
+- Worked with distributed microservices architecture and REST APIs
+- Wrote integration tests with 95% coverage for a critical payments service
+
+Research Assistant — Berkeley AI Research Lab (2023–2024)
+- Implemented transformer-based NLP pipelines in Python using PyTorch
+- Contributed to a paper on efficient fine-tuning of large language models
+- Maintained a shared codebase with 3 other researchers using Git
+
+PROJECTS
+Distributed Task Queue (github.com/alexchen/taskq)
+- Built a Kafka-based task queue in Go with a Python consumer SDK
+- Deployed on GCP using Kubernetes; handles 10k+ messages per second
+
+OpenSource Contributions
+- Contributed 3 PRs to the FastAPI repository (bug fixes + docs)
+- Merged feature into a 2k-star observability library (Prometheus exporter)
+
+ACHIEVEMENTS
+- 1st place, Cal Hacks 2024 (500+ participants)
+- Dean's List, 4 consecutive semesters
